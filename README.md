@@ -6,9 +6,15 @@ Open **Settings → Updates** and choose **Check for updates**. Read the release
 
 For offline use, download `stable.zup` from this repository and select **Open update file** in Updates. The same checks run before installation.
 
+## 7.3 · Board theSetup
+
+[Download the signed 7.3 desktop update](https://raw.githubusercontent.com/Oma100-tech/ZorqiOS-Updates/main/7.3/ZorqiOS-07.3.zup) for installed 7.0 through 7.2 systems, or use Settings → Updates. This update includes Discover.
+
+After restarting, Board theSetup opens once per user. Preview wallpapers and accents, choose a greeting and second clock, and set task privacy, auto-lock and focus preferences. Finish setup saves your choices. Skip setup discards edits. Reopen it anytime from Settings → Board theSetup.
+
 ## 7.2 · Discover
 
-[Download the signed 7.2 update](https://raw.githubusercontent.com/Oma100-tech/ZorqiOS-Updates/main/7.2/ZorqiOS-07.2.zup) for installed 7.0 or 7.1 desktops, or check for updates in Settings. After restarting, click the pink shopping bag on the dock.
+[Download the signed 7.2 update](https://raw.githubusercontent.com/Oma100-tech/ZorqiOS-Updates/main/7.2/ZorqiOS-07.2.zup) for installed 7.0 or 7.1 desktops. After restarting, click the pink shopping bag on the dock.
 
 Browse 120 listings across eight categories, save favorites, launch installed apps and track changes in History. Discover installs optional apps from your configured Debian repositories with administrator approval. Pocket tools includes a unit converter, text utilities, a color picker and a dice roller. The desktop update includes Screenshot Studio and leaves additional app downloads up to you.
 
