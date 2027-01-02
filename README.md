@@ -6,9 +6,15 @@ Open **Settings → Updates** and choose **Check for updates**. Read the release
 
 For offline use, download `stable.zup` from this repository and select **Open update file** in Updates. The same checks run before installation.
 
+## 7.4 · Zorqi Studio
+
+[Download the signed 7.4 desktop update](https://raw.githubusercontent.com/Oma100-tech/ZorqiOS-Updates/main/7.4/ZorqiOS-07.4.zup) for installed 7.0 through 7.3 systems, or use Settings → Updates and restart.
+
+Click the purple Studio icon in the dock for Sketch, Journal, Habits, Flashcards, Countdown, Split bill, Palette, Pairs and Image fit. They work offline. Discover now lists 180 optional and installed apps. Star apps in the launcher, manage recent apps in Settings → System and try the Rose and Honey accents in Appearance.
+
 ## 7.3 · Board theSetup
 
-[Download the signed 7.3 desktop update](https://raw.githubusercontent.com/Oma100-tech/ZorqiOS-Updates/main/7.3/ZorqiOS-07.3.zup) for installed 7.0 through 7.2 systems, or use Settings → Updates. This update includes Discover.
+[Download the signed 7.3 desktop update](https://raw.githubusercontent.com/Oma100-tech/ZorqiOS-Updates/main/7.3/ZorqiOS-07.3.zup) for installed 7.0 through 7.2 systems. This update includes Discover.
 
 After restarting, Board theSetup opens once per user. Preview wallpapers and accents, choose a greeting and second clock, and set task privacy, auto-lock and focus preferences. Finish setup saves your choices. Skip setup discards edits. Reopen it anytime from Settings → Board theSetup.
 
